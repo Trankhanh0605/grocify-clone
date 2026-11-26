@@ -1,0 +1,6 @@
+{
+  "name": "expo",
+  "displayName": "Expo MCP",
+  "description": "Official Expo Model Context Protocol (MCP) server for Expo docs, EAS builds, workflows, Expo Observe, TestFlight, and local simulator automation.",
+  "homepage": "https://docs.expo.dev/mcp/"
+}
