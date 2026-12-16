@@ -13,5 +13,6 @@ export default function SignInScreen() {
     }
   }, [session?.status, router])
 
-  return <AuthView isDismissible={false} />
+  // return <AuthView isDismissible={false} />
+  return <AuthView mode="signInOrUp" />
 }

@@ -1,4 +1,5 @@
 import { useAuth, useUser } from '@clerk/expo'
+import { UserButton } from '@clerk/expo-native-components'
 import { Link } from 'expo-router'
 import { useState } from 'react'
 import { Button, StyleSheet, Text, View } from 'react-native'
@@ -32,6 +33,10 @@ export default function HomeScreen() {
         onPress={handleSignOut}
         disabled={isSigningOut}
       />
+
+      <View style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
+        <UserButton />
+      </View>
 
       <Link href="/about" style={styles.link}>
         About
